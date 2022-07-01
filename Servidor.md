@@ -79,4 +79,9 @@ A seguir veja de forma mais resumida sobre os commits do Servidor e o que foi fe
 
 27/06/2022 - Criação de Validação e Segurança de funções para o usuário, Criação de novas tabelas para as validações
 
-27/06/2022 -Pequenas Correções no Sistema, Teste do Seeder realizado funcionalmente
+27/06/2022 - Pequenas Correções no Sistema, Teste do Seeder realizado funcionalmente
+
+29/06/2022 - Foi criada a tela de autenticação para a CAC
+
+
+
