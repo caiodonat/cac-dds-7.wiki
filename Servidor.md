@@ -83,5 +83,6 @@ A seguir veja de forma mais resumida sobre os commits do Servidor e o que foi fe
 
 29/06/2022 - Foi criada a tela de autenticação para a CAC
 
+01/07/2022 - Desenvolvimento e Finalização da API para os funcionários da CAC
 
 
