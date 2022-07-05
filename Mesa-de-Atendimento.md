@@ -46,3 +46,7 @@ A seguir veja de forma mais resumida sobre os commits da mesa de atendimento e o
 20/06/2022 - Adição do Layout da Tela de Configurações, Mudanças na Interface
 
 22/06/2022 - Melhoria na Navegação do Usuário
+
+01/07/2022 - Modificações nas variáveis e nas telas da aplicação, Pequenos ajustes de qualidade 
+
+04/07/2022 - Interface agora conta com horário e data atual
