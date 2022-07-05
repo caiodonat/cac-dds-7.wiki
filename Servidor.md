@@ -85,4 +85,4 @@ A seguir veja de forma mais resumida sobre os commits do Servidor e o que foi fe
 
 **01/07/2022** - Desenvolvimento e Finalização da API para os funcionários da CAC
 
-
+04/07/2022 - Início do desenvolvimento da Tokenização na API
