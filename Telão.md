@@ -23,3 +23,5 @@ A seguir veja de forma mais resumida sobre os commits do Telão e o que foi feit
 13/06/2022 - Mudança no Código para melhor Performance das Filas
 
 20/06/2022 - Ajustes nas Interface do Telão e Mesclagem de Códigos
+
+01/07/2022 - Melhoria no telão em relação a visualização de senhas
