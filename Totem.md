@@ -27,3 +27,7 @@ A seguir veja de forma mais resumida sobre os commits do Totem e o que foi feito
 15/06/2022 - Ajustes na Sintaxe do Sistema 
 
 23/06/2022 - Alerta adicionado quando o Cliente for emitir uma Senha
+
+01/07/2022 - Alterações no alerta de emissão de senha
+
+04/07/2022 - Melhoria na inteligência dos serviços 
