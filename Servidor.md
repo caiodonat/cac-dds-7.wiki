@@ -7,7 +7,7 @@ A seguir veja de forma mais resumida sobre os commits do Servidor e o que foi fe
 
 11/04/2022 - Criação do Servidor
 
-15/04/2022 -Primeiro Commit e Estruturação do Servidor
+15/04/2022 - Primeiro Commit e Estruturação do Servidor
 
 17/04/2022 - Modelagem inicial do Banco de Dados
 
