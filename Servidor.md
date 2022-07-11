@@ -89,4 +89,4 @@ A seguir veja de forma mais resumida sobre os commits do Servidor e o que foi fe
 
 05/07/2022 - Melhorias na qualidade visual do código
 
-08/07/2022 - Melhoras ao banco de dados com aplicação de chave estrangeira no sistema de dados
+08/07/2022 - Melhoras ao Banco de Dados com aplicação de chave estrangeira no sistema de Dados
