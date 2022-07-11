@@ -50,3 +50,5 @@ A seguir veja de forma mais resumida sobre os commits da mesa de atendimento e o
 01/07/2022 - Modificações nas variáveis e nas telas da aplicação, Pequenos ajustes de qualidade 
 
 05/07/2022 - Adição de nome para os botões na tela inicial
+
+08/07/2022 - Recuperação e Mesclagem de códigos
