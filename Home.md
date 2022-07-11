@@ -14,13 +14,13 @@ A CAC foi feita pela equipe DDS-7 no SENAI Vitória - ES (Unidade Beira-mar) com
 
 _Caio Henrique Donat_ - Líder e Gerente do Projeto
 
-_Gustavo Endringer Pereira e Flávio Batista dos Santos Menezes_ - Frontend
+_Claudionor Bremenkamp Camponez_ - Documentação
 
 _Enderson Pereira Barcelos_ - Estruturação do Banco de Dados e Hospedagem
 
-_Lucas Pereira Jorge_ - Tester
+_Gustavo Endringer Pereira e Flávio Batista dos Santos Menezes_ - Frontend
 
-_Claudionor Bremenkamp Camponez_ - Documentação
+_Lucas Pereira Jorge_ - Tester
 
 **Recursos Utilizados**
 
