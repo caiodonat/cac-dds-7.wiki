@@ -31,3 +31,5 @@ A seguir veja de forma mais resumida sobre os commits do Totem e o que foi feito
 01/07/2022 - Alterações no alerta de emissão de senha
 
 04/07/2022 - Melhoria na inteligência dos serviços 
+
+05/07/2022 - Captura e Inserção de valores na Checkbox
