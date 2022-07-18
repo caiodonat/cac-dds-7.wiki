@@ -4,4 +4,8 @@ O Servidor é a estrutura principal das branches, com ele os demais diretórios 
 **Trajetória**
 
 A seguir veja de forma mais resumida sobre os commits do Servidor e o que foi feito nos dias, os commits marcados em vermelho representam um Milestone(marco) do projeto:
-![image](https://user-images.githubusercontent.com/83303081/178796187-2da7fda6-3058-4889-92e5-39e1302e5123.png)
+
+
+![image](https://user-images.githubusercontent.com/83303081/179573970-7c78a547-dfd9-4f25-a46e-ee51cf609e50.png)
+![image](https://user-images.githubusercontent.com/83303081/179573639-881008fd-d578-4d63-a140-6ad26e105685.png)
+
