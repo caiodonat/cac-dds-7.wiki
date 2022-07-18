@@ -2,4 +2,7 @@ Se trata da interface que o atendente utilizará para exercer o seu trabalho, a 
 
 A seguir veja de forma mais resumida sobre os commits do Servidor e o que foi feito nos dias, Os commits marcados em vermelho representam um Milestone(marco) do projeto:
 
-![image](https://user-images.githubusercontent.com/83303081/178796885-20d8ddf1-dd84-4bb3-9e45-cb8253ff2f2d.png)
+
+![image](https://user-images.githubusercontent.com/83303081/179575333-069964ae-71ad-4ebf-9012-a845c952980f.png)
+
+
